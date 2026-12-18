@@ -145,24 +145,58 @@
     start();
   }
 
-  /* ---------- Contact: loading overlay while the message is sent ---------- */
+  /* ---------- Contact form (Web3Forms, sent in the background) ---------- */
   const contactForm = document.querySelector("form.contact");
   if (contactForm) {
-    contactForm.addEventListener("submit", () => {
+    const btn = contactForm.querySelector('button[type="submit"]');
+    const okMsg = document.getElementById("form-ok");
+    const errMsg = document.getElementById("form-err");
+    const resetBtn = () => { btn.disabled = false; btn.textContent = "Send message"; };
+
+    contactForm.addEventListener("submit", async (e) => {
       // "submit" only fires after the browser's field validation has passed
-      const btn = contactForm.querySelector('button[type="submit"]');
-      if (btn) { btn.disabled = true; btn.textContent = "Sending…"; }
+      if (!window.fetch) return; // very old browsers: normal POST + redirect
+      e.preventDefault();
+      okMsg.hidden = true; errMsg.hidden = true;
+      btn.disabled = true; btn.textContent = "Sending…";
       if (window.showLoader) window.showLoader("Sending message");
+
+      const data = new FormData(contactForm);
+      data.delete("redirect");
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 20000);
+      let fallingBack = false;
+      try {
+        const res = await fetch(contactForm.action, {
+          method: "POST", body: data, headers: { Accept: "application/json" }, signal: ctrl.signal
+        });
+        const json = await res.json().catch(() => ({}));
+        if (!res.ok || json.success === false) throw new Error(json.message || "Request failed");
+        contactForm.reset();
+        okMsg.hidden = false;
+      } catch (err) {
+        if (err.name === "TypeError") {
+          // Network/CORS problem: fall back to a normal form POST, which redirects
+          // back here with ?sent=1. The loader stays up while the browser navigates.
+          fallingBack = true;
+          HTMLFormElement.prototype.submit.call(contactForm);
+          return;
+        }
+        errMsg.textContent = "Sorry, the message could not be sent. Please try again or email me at eronjr17.ej@gmail.com.";
+        errMsg.hidden = false;
+      } finally {
+        clearTimeout(timer);
+        if (!fallingBack) {
+          resetBtn();
+          if (window.hideLoader) window.hideLoader();
+          (okMsg.hidden ? errMsg : okMsg).scrollIntoView({ block: "center", behavior: "smooth" });
+        }
+      }
     });
-    // Restore the button if the user comes back with the Back button
-    window.addEventListener("pageshow", (e) => {
-      if (!e.persisted) return;
-      const btn = contactForm.querySelector('button[type="submit"]');
-      if (btn) { btn.disabled = false; btn.textContent = "Send message"; }
-    });
+    window.addEventListener("pageshow", (e) => { if (e.persisted) resetBtn(); });
   }
 
-  /* ---------- Contact: confirmation after FormSubmit redirect ---------- */
+  /* Confirmation when the no-JS fallback redirects back here */
   const params = new URLSearchParams(location.search);
   if (params.get("sent") === "1") {
     const ok = document.getElementById("form-ok");

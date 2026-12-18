@@ -359,6 +359,7 @@ form.contact input, form.contact textarea {
 form.contact input:focus, form.contact textarea:focus { outline: none; border-color: var(--accent); }
 form.contact button { justify-self: start; cursor: pointer; font: inherit; }
 form.contact .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.form-err { background: color-mix(in srgb, #c0392b 10%, var(--card)); color: #a8322a; border-color: color-mix(in srgb, #c0392b 35%, transparent); }
 .form-ok {
   margin: 0; padding: 12px 14px; border-radius: 8px; font-size: 14.5px;
   background: var(--accent-soft); color: var(--accent-ink); border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
