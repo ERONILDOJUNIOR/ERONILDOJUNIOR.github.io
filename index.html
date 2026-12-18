@@ -1,650 +1,472 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <script>document.documentElement.classList.add("js")</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eronildo Júnior · Software Engineer &amp; AI Researcher</title>
+  <meta name="description" content="Eronildo José da Silva Júnior, software engineer and AI researcher working on AI for software engineering, LLMs, information retrieval and test quality. M.Sc. in Computer Science, Ph.D. candidate at UFBA.">
+  <meta name="keywords" content="AI for Software Engineering, LLM, Information Retrieval, Test Smells, Dart, Flutter, Software Quality, UFBA">
+  <meta property="og:title" content="Eronildo Júnior · Software Engineer & AI Researcher">
+  <meta property="og:description" content="AI for Software Engineering · LLMs · Information Retrieval · Test Quality">
+  <meta property="og:image" content="assets/img/profile-640.jpg">
+  <meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121418" media="(prefers-color-scheme: dark)">
 
-  <title>Eronildo Júnior</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+  <link href="assets/img/favicon.svg" rel="icon" type="image/svg+xml">
+  <link href="assets/img/favicon-32.png" rel="icon" type="image/png" sizes="32x32">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
-  <!-- Favicons -->
-  <link href="assets/img/favicon1.jpg" rel="icon">
-  <link href="assets/img/apple-touch-icon1.jpg" rel="apple-touch-icon">
-
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: iPortfolio - v3.9.1
-  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link href="assets/css/site.css" rel="stylesheet">
 </head>
 
 <body>
 
-  <!-- ======= Mobile nav toggle button ======= -->
-  <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
-
-  <!-- ======= Header ======= -->
-  <header id="header">
-    <div class="d-flex flex-column">
-
-      <div class="profile">
-        <img src="assets/img/profile-img.jpg" alt="" class="img-fluid rounded-circle">
-        <h1 class="text-light"><a href="index.html">Eronildo Júnior</a></h1>
-        <div class="social-links mt-3 text-center">
-          <a href="https://www.instagram.com/eronildojunioroficial/" target="_blank" rel="noopener noreferrer" class="instagram"><i class="bx bxl-instagram"></i></a>
-          <a href="https://www.linkedin.com/in/eronildo-junior-oficial/" target="_blank" rel="noopener noreferrer" class="linkedin"><i class="bx bxl-linkedin"></i></a>
-          <a href="https://github.com/ERONILDOJUNIOR" target="_blank" rel="noopener noreferrer" class="github"><i class="bx bxl-github"></i></a>
-        </div>
-      </div>
-
-      <nav id="navbar" class="nav-menu navbar">
-        <ul>
-          <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a></li>
-          <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
-          <li><a href="#skills" class="nav-link scrollto"><i class="bx bx-code"></i> <span>Skills</span></a></li>
-          <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Resume</span></a></li>
-          <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-award"></i> <span>Certifications</span></a></li>
-          <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contact</span></a></li>
-        </ul>
-        
-      </nav><!-- .nav-menu -->
+  <!-- ===================== Nav ===================== -->
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="#top">Eronildo Júnior</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu">
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
     </div>
-  </header><!-- End Header -->
+  </header>
 
-  <!-- ======= Hero Section ======= -->
-  <section id="hero" class="d-flex flex-column justify-content-center align-items-center">
-    <div class="hero-container" data-aos="fade-in">
-      <h1>Eronildo J S Júnior</h1>
-      <p>I'm <span class="typed" data-typed-items="Computer Engineer, FullStack Developer "></span></p>
-    </div>
-  </section><!-- End Hero -->
+  <main id="top">
 
-  <main id="main">
-
-    <!-- ======= About Section ======= -->
-    <section id="about" class="about">
-      <div class="container">
-        <div class="section-title">
-          <h2>About</h2>
-          <p>"May my story be a doodle in the universe, If God is the context of my text, that's all that matters."
-            - Anderson Freire.
+    <!-- ===================== Hero ===================== -->
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow">Software Engineer &amp; AI Researcher</p>
+          <h1>Eronildo Júnior</h1>
+          <p class="tagline">I build and study <span class="rotator" id="rotator" aria-live="polite">software engineering</span><span class="caret" aria-hidden="true"></span></p>
+          <p class="lede">
+            M.Sc. in Computer Science and Ph.D. candidate at the Federal University of Bahia. I work where
+            artificial intelligence meets software engineering: LLMs, information retrieval and test quality.
+            Currently a Research Engineer at Embraer, leading the experimental design of an AI-powered retrieval system.
           </p>
-        </div>
-        <div class="row">
-          <div class="col-lg-4" data-aos="fade-right">
-            <img src="assets/img/profile-img.jpg" class="img-fluid" alt="">
+          <div class="links">
+            <a class="btn primary" href="mailto:eronjr17.ej@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              Email me
+            </a>
+            <a class="btn" href="https://www.linkedin.com/in/eronildo-junior-oficial/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75ZM9.5 9.75h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5c0-1.2-.02-2.73-1.66-2.73-1.67 0-1.92 1.3-1.92 2.64V21h-4V9.75Z"/></svg>
+              LinkedIn
+            </a>
+            <a class="btn" href="https://github.com/ERONILDOJUNIOR" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.84c.85 0 1.71.12 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+              GitHub
+            </a>
           </div>
-          <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-            <h3>Computer Engineer &amp; FullStack Developer.</h3>
-            <p class="fst-italic">
-              I want to learn new forms of technology and consolidate everything I already know.
-            </p>
-            <div class="row">
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>26 Feb 1998</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+55 (87) 98869-8548</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Salvador-BA, BR</span></li>
-                </ul>
-              </div>
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span>25</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>Bachelor</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>eronjr17.ej@gmail.com</span></li>
-                </ul>
-              </div>
-            </div>
+          <div class="meta-line">
+            <span>Salvador, Brazil</span>
+            <span>Open to relocation &amp; international internships</span>
           </div>
         </div>
-      </div>
-    </section><!-- End About Section -->
-  
-
-    <!--  ======= Facts Section =======  
-    <section id="facts" class="facts">
-      <div class="container">
-        <div class="section-title">
-          <h2>Facts</h2>
-          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
-        </div>
-        <div class="row no-gutters">
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up">
-            <div class="count-box">
-              <i class="bi bi-emoji-smile"></i>
-              <span data-purecounter-start="0" data-purecounter-end="232" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Happy Clients</strong> consequuntur quae</p>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="100">
-            <div class="count-box">
-              <i class="bi bi-journal-richtext"></i>
-              <span data-purecounter-start="0" data-purecounter-end="521" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Projects</strong> adipisci atque cum quia aut</p>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="200">
-            <div class="count-box">
-              <i class="bi bi-headset"></i>
-              <span data-purecounter-start="0" data-purecounter-end="1453" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Hours Of Support</strong> aut commodi quaerat</p>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="300">
-            <div class="count-box">
-              <i class="bi bi-people"></i>
-              <span data-purecounter-start="0" data-purecounter-end="32" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Hard Workers</strong> rerum asperiores dolor</p>
-            </div>
-          </div>
+        <div class="portrait">
+          <img src="assets/img/profile-640.jpg" alt="Portrait of Eronildo Júnior" width="640" height="640">
         </div>
       </div>
     </section>
 
-    ======= End Facts Section ======= -->
-    <!-- ======= Skills Section ======= -->
-    <section id="skills" class="skills section-bg">
-      <div class="container">
-        <div class="section-title">
-          <h2>Hard Skills</h2>
-          <h4>Some of the programming languages ​​I know</h4>
-        </div>
-        <div class="row skills-content">
-          <div class="col-lg-6" data-aos="fade-up">
-            <div class="progress">
-              <span class="skill">HTML <i class="val">100%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill">CSS <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill">JavaScript <i class="val">85%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill">Node.JS <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill"> Angular <i class="val">70%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up">
-            <div class="progress">
-              <span class="skill">Python <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill"> C <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill"> SQL <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill"> GO <i class="val">40%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill"> Java <i class="val">95%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-          </div>          
-        </div>
-        <div class="section-title">
-          <h4>Some of the technologies I'm familiar with</h4>
-        </div>
-        <div class="row skills-content">
-          <div class="col-lg-6" data-aos="fade-up">
-            <div class="progress">
-              <span class="skill">Docker <i class="val">60%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill">GIT <i class="val">95%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill">Jenkins <i class="val">45%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up">
-            <div class="progress">
-              <span class="skill">Google Analytics <i class="val">40%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill"> Dynatrace <i class="val">40%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill"> CorelDraw <i class="val">60%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-          </div>          
-        </div>
-        <div class="section-title">
-          <h2>Soft Skills</h2>
-          <!-- <h4>Some of the technologies I'm familiar with</h4> -->
-        </div>
-        <div class="row skills-content">
-          <div class="col-lg-6" data-aos="fade-up">
-            <div class="progress">
-              <span class="skill">Collaboration <i class="val">95%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill">Communication <i class="val">100%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up">
-            <div class="progress">
-              <span class="skill">Emotional intelligence <i class="val">97%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="97" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill"> Organization <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-          </div>          
+    <!-- ===================== Areas ===================== -->
+    <section class="areas" id="areas" aria-label="Areas of interest">
+      <div class="wrap">
+        <p class="areas-label">What I care about</p>
+        <div class="area-grid">
+          <article class="area" data-area="software engineering">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg>
+            <h3>Software Engineering</h3>
+            <p>Architecture, empirical studies and code that stays easy to change.</p>
+            <div class="mini"><span>Architecture</span><span>Empirical SE</span><span>Flutter</span><span>Spring</span></div>
+          </article>
+          <article class="area" data-area="artificial intelligence">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg>
+            <h3>Artificial Intelligence</h3>
+            <p>LLMs, embeddings and retrieval systems evaluated with real metrics.</p>
+            <div class="mini"><span>LLMs</span><span>RAG</span><span>Embeddings</span><span>NLP</span></div>
+          </article>
+          <article class="area" data-area="embedded systems">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 7V3M14 7V3M10 21v-4M14 21v-4M7 10H3M7 14H3M21 10h-4M21 14h-4"/></svg>
+            <h3>Embedded Development</h3>
+            <p>Real-time speed telemetry for Baja SAE off-road vehicles, from sensor to dashboard.</p>
+            <div class="mini"><span>ATmega328P</span><span>LoRa</span><span>C</span><span>Sensors</span></div>
+          </article>
+          <article class="area" data-area="DevOps pipelines">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9a3 3 0 1 0 0 6c3 0 7-6 10-6a3 3 0 1 1 0 6c-3 0-7-6-10-6z"/></svg>
+            <h3>DevOps</h3>
+            <p>Automated pipelines that make every change traceable and repeatable.</p>
+            <div class="mini"><span>CI/CD</span><span>Docker</span><span>Jenkins</span><span>AWS</span></div>
+          </article>
+          <article class="area" data-area="secure software">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.4-2.9 7.6-7 9-4.1-1.4-7-4.6-7-9V6z"/><path d="M9.5 12l2 2 3.5-4"/></svg>
+            <h3>Security</h3>
+            <p>DevSecOps practice and data privacy in regulated environments.</p>
+            <div class="mini"><span>DevSecOps</span><span>Data privacy</span><span>Security policies</span></div>
+          </article>
+          <article class="area" data-area="software quality">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.3-4.3M8.5 11.2l1.8 1.8 3.3-3.6"/></svg>
+            <h3>Quality &amp; Testing</h3>
+            <p>Test smells, static analysis and tests that developers can trust.</p>
+            <div class="mini"><span>Static analysis</span><span>Test smells</span><span>Golden tests</span></div>
+          </article>
         </div>
       </div>
     </section>
-  <!-- End Skills Section -->
 
-  <!-- ======= Resume Section ======= -->
-    <section id="resume" class="resume">
-      <div class="container">
-        <div class="section-title">
-          <h2>Resume</h2>
-          <p></p>
+    <!-- ===================== Experience ===================== -->
+    <section class="block" id="experience">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="num">01 · Experience</span>
+          <h2>Professional experience</h2>
         </div>
-        <div class="row">
-          <div class="col-lg-6" data-aos="fade-up">
-            <h3 class="resume-title">Sumary</h3>
-            <div class="resume-item pb-0">
-              <h4>Eronildo Júnior</h4>
-              <p><em></em></p>
-              <ul>
-                <li>Av. Luís Viana Filho, 2774 - Imbuí, Salvador - BA, 41720-200.</li>
-                <li>(87) 98869-8548</li>
-                <li>eronjr17.ej@gmail.com</li>
-              </ul>
-            </div>
-            <h3 class="resume-title">Education</h3>
-            <div class="resume-item">
-              <h4>Complete High School</h4>
-              <h5>2013 - 2015</h5>
-              <p><em> <a href="https://www.instagram.com/eremsal10/" target="_blank">High School Reference School in Salgueiro, Salgueiro-PE, BR.</a></em></p>
-              <p>High school completed.</p>
-            </div>
-            <div class="resume-item">
-              <h4>Bachelor of Computer Engineer </h4>
-              <h5>2016 - 2022</h5>
-              <p><em> <a href="https://portais.univasf.edu.br" target="_blank"> Federal University of São Francisco valley’s(UNIVASF), Juazeiro-BA, BR.</a></em></p>
-              <p> <a href="http://www.cecomp.univasf.edu.br" target="_blank">Graduate Course in Computer Engineering.</a> </p>
-            </div>
-            <div class="resume-item">
-              <h4> Postgraduate in Technology and Innovation Projects for the Federal Judiciary </h4>
-              <h5>2023 - ...</h5>
-              <p><em> <a href="https://www.ufba.br" target="_blank"> Federal University of Bahia(UFBA), Salvador-BA, BR. </a></em></p>
-              <p><a href="https://sites.google.com/view/residenciasjba/home" target="_blank">IT residency – lato sensu graduate course in technology and innovation projects for the Federal Judiciary – Class II.</a>  </p>
-            </div>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Professional Experience</h3>
-            <div class="resume-item">
-              <h4>Automotive Electronic Engineer</h4>
-              <h5>2019 - 2022</h5>
-              <p><em> <a href="https://www.instagram.com/baajatinga/" target="_blank">BAAJATINGA </a> - UNIVASF, Juazeiro-BA, BR.</em></p>
-              <ul>
-                <li>Responsible for the elaboration and execution of the electronic project for off-road cars of the BAJA type, presentation of all stages of electronic project and documentation, helping the systems that make up the team in the acquisition of relevant data for the project.</li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Intern at Agility Networks Tecnologia</h4>
-              <h5>Feb/2022 - Oct/2022</h5>
-              <p><em> <a href="https://somosagility.com.br" target="_blank">Agility</a> - São paulo-SP, BR. </em></p>
-              <ul>
-                <li>Acting as a DevSecOps Engineer in training. Keeping the infrastructure up to date, solving customer calls and demands.</li>
-              </ul>
-            </div>  
-            <div class="resume-item">
-              <h4>Intern at the Federal Regional Court of the 1st Region (TRF1)</h4>
-              <h5>Apr/2023 - ...</h5>
-              <p><em> <a href="https://portal.trf1.jus.br/sjba/pagina-inicial.htm" target="_blank" >SJBA</a> - Salvador-BA, BR.</em></p>
-              <ul>
-                <li>Responsible for the development of software solutions for the various areas of the Judiciary Section of Bahia (SJBA).</li>
-              </ul>
-            </div>          
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- End Resume Section -->
 
-    
-    
-    <!-- ======= Portfolio Section ======= -->
-    <section id="portfolio" class="portfolio section-bg">
-      <div class="container">
-        <div class="section-title">
-          <h2>Certifications</h2>
-          <p></p>
-        </div>        
-        <div class="row" data-aos="fade-up">
-          <div class="col-lg-12 d-flex justify-content-center">
-            <ul id="portfolio-flters">
-              <li data-filter="*" class="filter-active">All </li>
-              <li data-filter=".filter-Degree" >Degree</li>
-              <li data-filter=".filter-Programing">Programing</li>
-              <li data-filter=".filter-Front-end">Front-end</li>
-              <li data-filter=".filter-Back-end">Back-end</li>
-              <li data-filter=".filter-InnovationManagement">Innovation and Management</li>
-              <li data-filter=".filter-DevOps">DevOps</li>              
+        <div class="entry reveal">
+          <div class="when">May 2026 – Present<br><span class="now">● current</span></div>
+          <div>
+            <h3>Research Engineer</h3>
+            <p class="org">Embraer · Engineering Team, Brazil</p>
+            <ul>
+              <li>Lead the experimental design of an AI-powered retrieval system that finds similar past cases to help engineers resolve non-conformance reports.</li>
+              <li>Translate engineering needs into hypotheses, success metrics and Python experiments, building a ground-truth golden set of similar reports with the engineers.</li>
+              <li>Test data-preparation strategies (sentence, token- and character-based chunking, attribute selection) and generate embeddings with Amazon Titan on AWS Bedrock.</li>
+              <li>Compare BM25, cosine similarity and Reciprocal Rank Fusion, prioritizing recall — missing a relevant case costs more than retrieving an irrelevant one.</li>
+              <li>Communicate results to drive the system’s architectural decisions and help automate the problem-resolution pipeline.</li>
             </ul>
           </div>
         </div>
-        <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="100">             
-          <div class="col-lg-4 col-md-6 portfolio-item filter-Degree">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/1562b60d-951f-4409-b608-073871168503_page-0001.jpg" class="img-fluid" alt="">
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/1562b60d-951f-4409-b608-073871168503_page-0001.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="UNIVERSITY DEGREE - Bachelor of Computer Engineering - UNIVASF"><i class="bx bx-plus"></i></a>
-                  <a href="degree-details.html" title="More Details"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-Back-end">
-              <div class="portfolio-wrap">
-                <img src="assets\img\portfolio\Certificação DIO\Formação Java Developer - DIO - Eronildo Júnior.jpg" class="img-fluid" alt="">
-                <div class="portfolio-links">
-                  <a href="assets\img\portfolio\Certificação DIO\Formação Java Developer - DIO - Eronildo Júnior.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Java Developer Certification - DIO - Eronildo Júnior"><i class="bx bx-plus"></i></a>
-                  <a href="javaDeveloper-details.html" title="More Details"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
+        <div class="entry reveal">
+          <div class="when">Mar 2024 – Sep 2025</div>
+          <div>
+            <h3>Research Developer</h3>
+            <p class="org">Positivo Tecnologia · Positivo Smart Home, Brazil</p>
+            <ul>
+              <li>Built features for the Positivo Smart Home app, a customer-facing Flutter app for iOS and Android.</li>
+              <li>Contributed to redesigning the app’s entire architecture to make it more modular, testable and maintainable.</li>
+              <li>Integrated the app with backend APIs and services to control smart home devices.</li>
+              <li>Protected quality with golden and automated tests in a Git-based workflow, in a cross-functional Scrum team.</li>
+            </ul>
           </div>
-        </div >
-      </div>
-    </section> 
-
-    <!-- End Portfolio Section -->
-
-    <!-- ======= Services Section =======   
-    <section id="services" class="services">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Services</h2>
-          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
         </div>
 
-          <div class="portfolio-wrap">
-            <img src="assets/img/portfolio/Diploma - Bacharel em Engenharia de Computação - UNIVASF.jpg" class="img-fluid" alt="">
-            <div class="portfolio-links">
-              <a href="assets/img/portfolio/1562b60d-951f-4409-b608-073871168503_page-0001.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Diploma - Bacharel em Engenharia de Computação - UNIVASF"><i class="bx bx-plus"></i></a>
-              <a href="degree-details.html" title="More Details"><i class="bx bx-link"></i></a>
-            </div>
+        <div class="entry reveal">
+          <div class="when">Apr 2023 – Mar 2024</div>
+          <div>
+            <h3>Software Development Intern</h3>
+            <p class="org">Federal Regional Court of the 1st Region (TRF1) · Salvador, Brazil</p>
+            <ul>
+              <li>Developed software solutions for several departments of the Federal Judiciary in Bahia, gathering requirements from different stakeholders.</li>
+              <li>Followed security and data-privacy policies in a regulated public-sector environment, alongside a residency program in technology and innovation.</li>
+            </ul>
           </div>
+        </div>
 
+        <div class="entry reveal">
+          <div class="when">Feb 2022 – Oct 2022</div>
+          <div>
+            <h3>DevSecOps Intern</h3>
+            <p class="org">Agility Networks · São Paulo, Brazil</p>
+            <ul>
+              <li>Kept infrastructure up to date with a security focus and resolved support requests from corporate clients, communicating directly with customers.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="entry reveal">
+          <div class="when">2019 – 2022</div>
+          <div>
+            <h3>Electronics Engineer</h3>
+            <p class="org">BAAJATINGA Baja SAE Team · UNIVASF, Brazil</p>
+            <ul>
+              <li>Owned the electronics design of off-road Baja vehicles, from planning to execution, and supported data acquisition for the other engineering areas.</li>
+              <li>Documented and presented every stage of the project in a multidisciplinary student team under competition deadlines.</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
-    
-      End Services Section -->
 
-    <!-- ======= Testimonials Section ======= 
-    <section id="testimonials" class="testimonials section-bg">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Testimonials</h2>
-          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
+    <!-- ===================== Research ===================== -->
+    <section class="block" id="research">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="num">02 · Research</span>
+          <h2>Research &amp; publications</h2>
+          <p>Empirical software engineering, test quality and the use of large language models to support engineering decisions.</p>
         </div>
 
-        <div class="testimonials-slider swiper" data-aos="fade-up" data-aos-delay="100">
-          <div class="swiper-wrapper">
+        <div class="feature reveal">
+          <p class="kicker">M.Sc. Thesis · UFBA · 2026</p>
+          <h3><i>Test Smells in Dart Projects: An Empirical Study and a Validated Catalog</i></h3>
+          <p class="org">Federal University of Bahia</p>
+          <ul>
+            <li>Extended <b>DNose</b>, an open-source static analysis tool, with 11 new AST-based detectors for test smells (flaky async tests, shared state between tests, duplicated setup and more) — 25 detectors in version 1.1.0.</li>
+            <li>Validated every detector in a controlled experiment with paired positive/negative cases (average F1 = 0.864), with the tool’s validation suite running in CI at a 100% pass rate.</li>
+            <li>Ran the tool on 4,144 real-world repositories and 21,679 test files, identifying more than 1.3 million test smell occurrences.</li>
+            <li>Analyzed 307 Stack Overflow discussions through qualitative coding with Fleiss’ Kappa; a Pareto analysis showed seven categories cover ~80% of cases.</li>
+            <li>Published a validated catalog of 24 test smells with refactoring strategies, plus open datasets and scripts for full reproducibility.</li>
+          </ul>
+        </div>
 
-            <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
-                <h3>Saul Goodman</h3>
-                <h4>Ceo &amp; Founder</h4>
-              </div>
+        <div class="grid-2">
+          <div class="feature reveal">
+            <p class="kicker">International collaboration · Sep 2025 – Feb 2026</p>
+            <h3>LLMs for software architecture</h3>
+            <p class="org">Instituto Superior Técnico, University of Lisbon · Portugal</p>
+            <ul>
+              <li>Investigated the use of LLMs (Gemini) to support software architecture decisions, evaluating outputs against expert golden solutions.</li>
+              <li>Collaborated with an international research group and presented progress in English.</li>
+            </ul>
+          </div>
+          <div class="feature reveal">
+            <p class="kicker">Ph.D. · 2026 – 2030</p>
+            <h3>AI for Software Engineering</h3>
+            <p class="org">Federal University of Bahia · Brazil</p>
+            <ul>
+              <li>Doctoral research in Computer Science (Software Engineering), continuing the work on AI-assisted software quality, LLMs and information retrieval.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="feature reveal">
+          <p class="kicker">Specialization Final Paper · UFBA · 2024</p>
+          <h3><i>A Comparative Study of Testing Tools for SOAP Web Services</i></h3>
+          <p class="org">Federal University of Bahia · IT Residency in Technology and Innovation for the Federal Judiciary (SJBA)</p>
+          <ul>
+            <li>Compared Postman, SoapUI and Visual Studio Code with Thunder Client for testing SOAP web services, to help teams choose the right tool for each kind of project.</li>
+            <li>Ran a user study: participants completed the same request task in each tool and rated learnability, error handling, efficiency, effectiveness and satisfaction on a 1–5 scale.</li>
+            <li>Measured response times across different payload sizes and compared how much performance detail each tool exposes.</li>
+            <li>Assessed test automation, CI/CD integration, reporting and support.</li>
+            <li>Findings: Thunder Client led in usability, Postman was the most versatile choice for automation and integrations, and SoapUI suited specialized SOAP testing.</li>
+          </ul>
+        </div>
+
+        <div class="feature reveal">
+          <p class="kicker">Undergraduate Thesis · UNIVASF · 2022</p>
+          <h3><i>An Embedded System for Capturing and Validating Speed in Mini-Baja Off-road Vehicles</i></h3>
+          <p class="org">Federal University of the São Francisco Valley · Advisor: Prof. Dr. Jadsonlee da Silva Sá</p>
+          <ul>
+            <li>Designed a real-time speed telemetry system for the BAAJATINGA Baja SAE team, split into an on-board embedded module and a supervisory application.</li>
+            <li>On-board module built around an ATmega328P microcontroller reading an inductive sensor at the brake disc, with timer interrupts measuring pulse intervals for speeds between 5 and 60 km/h.</li>
+            <li>Transmitted data wirelessly over a long-range LoRa link to a ground validation module connected through USB-serial.</li>
+            <li>Built the supervisory software in Node.js (Express, SerialPort, Socket.io, Chart.js): it converts readings to km/h, logs them to CSV and updates a live dashboard.</li>
+            <li>Followed the V-model: circuit and network simulations, lab verification of the dashboard and validation tests on the team’s car.</li>
+          </ul>
+        </div>
+
+        <p class="pub reveal">
+          <b>Junior, E.</b> et al. <i>Test Smells through the Lens of the Dart Community: A Mixed-Methods Study on Grey Literature and Developer Perceptions.</i>
+          SAST 2026, Brazilian Symposium on Systematic and Automated Software Testing.
+          <small>First author</small>
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== Education ===================== -->
+    <section class="block" id="education">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="num">03 · Education</span>
+          <h2>Education</h2>
+        </div>
+
+        <div class="entry reveal">
+          <div class="when">2026 – 2030<br><span class="now">● in progress</span></div>
+          <div>
+            <h3>Ph.D. in Computer Science (Software Engineering)</h3>
+            <p class="org">Federal University of Bahia (UFBA), Brazil</p>
+          </div>
+        </div>
+        <div class="entry reveal">
+          <div class="when">2024 – 2026</div>
+          <div>
+            <h3>M.Sc. in Computer Science (Software Engineering)</h3>
+            <p class="org">Federal University of Bahia (UFBA), Brazil · completed July 2026</p>
+            <ul>
+              <li>Coursework in Natural Language Processing, from fundamentals to Transformers and LLMs.</li>
+              <li>Research stay in Lisbon, Portugal, with Instituto Superior Técnico (Sep 2025 – Feb 2026).</li>
+            </ul>
+          </div>
+        </div>
+        <div class="entry reveal">
+          <div class="when">2023 – 2024</div>
+          <div>
+            <h3>Postgraduate Specialization in Technology and Innovation Projects for the Federal Judiciary</h3>
+            <p class="org">Federal University of Bahia (UFBA), Brazil</p>
+            <p class="note">IT Residency program (Cohort II) in partnership with the Federal Court in Bahia. Final paper: a comparative study of testing tools for SOAP web services. <a href="#research">See research</a></p>
+          </div>
+        </div>
+        <div class="entry reveal">
+          <div class="when">2016 – 2022</div>
+          <div>
+            <h3>B.Eng. in Computer Engineering</h3>
+            <p class="org">Federal University of the São Francisco Valley (UNIVASF), Brazil</p>
+            <p class="note">Thesis: embedded real-time speed telemetry for Baja SAE vehicles (ATmega328P, LoRa, Node.js). <a href="#research">See research</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Awards ===================== -->
+    <section class="block" id="awards">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="num">04 · Awards</span>
+          <h2>Honors &amp; awards</h2>
+        </div>
+
+        <div class="awards body-col reveal">
+          <div class="award gold">
+            <span class="medal" aria-hidden="true"><span>1</span></span>
+            <div>
+              <p class="award-kind">Gold medal · 2014</p>
+              <h3>Brazilian Physics Olympiad for Public Schools</h3>
+              <p class="org">OBFEP · Olimpíada Brasileira de Física das Escolas Públicas</p>
             </div>
-
-
-            <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="100">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
-                <h3>Sara Wilsson</h3>
-                <h4>Designer</h4>
-              </div>
-            </div> 
-
-            <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="200">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
-                <h3>Jena Karlis</h3>
-                <h4>Store Owner</h4>
-              </div>
-            </div> 
-
-            <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="300">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
-                <h3>Matt Brandon</h3>
-                <h4>Freelancer</h4>
-              </div>
-            </div> 
-
-            <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="400">
-                <div class="portfolio-wrap">
-                  <img src="assets/img/portfolio/Curso HTML5 e CSS3 parte 3_ trabalhando com formulários e tabelas - Alura.jpg" class="img-fluid" alt="">
-                  <div class="portfolio-links">
-                    <a href="assets/img/portfolio/Curso HTML5 e CSS3 parte 3_ trabalhando com formulários e tabelas - Alura.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Curso HTML5 e CSS3 parte 3 - trabalhando com formulários e tabelas - Alura"><i class="bx bx-plus"></i></a>
-                    <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a> 
-                  </div>
-                </div>
-              </div>
-
           </div>
-          
-        </div>
-        <div class="swiper-pagination"></div>
-      </div>
-    </section> 
-
-    End Testimonials Section -->
-
-    <!-- ======= Contact Section ======= -->
-    <section id="contact" class="contact">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Contact</h2>
-          <p>Let's work together!</p>
-        </div>
-
-        <div class="row" data-aos="fade-in">
-
-          <div class="col-lg-5 d-flex align-items-stretch">
-            <div class="info">
-              <div class="address">
-                <i class="bi bi-geo-alt"></i>
-                <h4>Location:</h4>
-                <p>Av. Luís Viana Filho, 2774 - Imbuí, Salvador - BA, 41720-200</p>
-              </div>
-
-              <div class="email">
-                <i class="bi bi-envelope"></i>
-                <h4>Email:</h4>
-                <p>eronjr17.ej@gmail.com</p>
-              </div>
-
-              <div class="phone">
-                <i class="bi bi-phone"></i>
-                <h4>Call:</h4>
-                <p>+55 (87) 98869-8548</p>
-              </div>
-
-              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.1306377465976!2d-38.43625314990528!3d-12.9634913908163!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7161b928da633b3%3A0x25d241b88c6793d9!2sCondom%C3%ADnio%20Villa%20de%20Roma%20II!5e0!3m2!1spt-BR!2sbr!4v1682649845577!5m2!1spt-BR!2sbr" frameborder="0" style="border:0; width: 100%; height: 290px;" allowfullscreen></iframe>
+          <div class="award silver">
+            <span class="medal" aria-hidden="true"><span>2</span></span>
+            <div>
+              <p class="award-kind">Silver medal · 2014</p>
+              <h3>Brazilian Astronomy and Astronautics Olympiad</h3>
+              <p class="org">OBA · Olimpíada Brasileira de Astronomia e Astronáutica</p>
             </div>
-
           </div>
+        </div>
+      </div>
+    </section>
 
-          <div class="col-lg-7 mt-5 mt-lg-0 d-flex align-items-stretch">
-            <form id="contact-form" class="php-email-form1" action="https://formsubmit.co/2d2db6227d425c18e5f272fd4faea03b" method="POST">
-              <div class="row">
-                <div class="form-group col-md-6">
-                  <label for="name">Your Name</label>
-                  <input type="text" name="name" class="form-control" id="name" required>
-                </div>
-                <div class="form-group col-md-6">
-                  <label for="name">Your Email</label>
-                  <input type="email" class="form-control" name="email" id="email" required>
-                </div>
-              </div>     
-              <div class="form-group">
-                <label for="name">Subject</label>
-                <input type="text" class="form-control" name="subject" id="subject" required>
-              </div>
-              <div class="form-group">
-                <label for="name">Message</label>
-                <textarea class="form-control" name="message" rows="10" required></textarea>
-              </div>
-              <div class="button">
-                <button type="submit">Send</button>
-              </div>
-                
-              
-         </form>
-          </div>
-
+    <!-- ===================== Skills ===================== -->
+    <section class="block" id="skills">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="num">05 · Skills</span>
+          <h2>Skills &amp; tools</h2>
         </div>
 
-      </div>
-    </section><!-- End Contact Section -->
+        <div class="skills reveal">
+          <div class="skill-row"><h4>Programming</h4><div class="tags">
+            <span class="tag hl">Python</span><span class="tag hl">Java 17</span><span class="tag hl">Dart / Flutter</span><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">SQL</span>
+          </div></div>
+          <div class="skill-row"><h4>AI &amp; NLP</h4><div class="tags">
+            <span class="tag hl">LLMs (Gemini)</span><span class="tag hl">Embeddings (Amazon Titan)</span><span class="tag">BM25</span><span class="tag">Cosine similarity</span><span class="tag">Reciprocal Rank Fusion</span><span class="tag">Chunking strategies</span><span class="tag">NLP · Transformers</span><span class="tag">RAG foundations</span>
+          </div></div>
+          <div class="skill-row"><h4>Model evaluation</h4><div class="tags">
+            <span class="tag">Precision · Recall · F1</span><span class="tag">Golden sets</span><span class="tag">Ground-truth datasets</span><span class="tag">Controlled experiments</span>
+          </div></div>
+          <div class="skill-row"><h4>Data &amp; statistics</h4><div class="tags">
+            <span class="tag">Descriptive statistics</span><span class="tag">Pareto analysis</span><span class="tag">Fleiss’ Kappa</span><span class="tag">Qualitative coding</span><span class="tag">PostgreSQL</span>
+          </div></div>
+          <div class="skill-row"><h4>Testing &amp; quality</h4><div class="tags">
+            <span class="tag hl">AST-based static analysis</span><span class="tag">Unit · integration · regression</span><span class="tag">API testing (Postman, SoapUI)</span><span class="tag">Golden tests</span><span class="tag">Selenium</span><span class="tag">Cypress</span>
+          </div></div>
+          <div class="skill-row"><h4>Back end &amp; cloud</h4><div class="tags">
+            <span class="tag">Spring Boot</span><span class="tag">JPA / Hibernate</span><span class="tag">REST APIs</span><span class="tag">AWS Bedrock</span><span class="tag">boto3</span>
+          </div></div>
+          <div class="skill-row"><h4>Front end &amp; mobile</h4><div class="tags">
+            <span class="tag">Flutter (iOS &amp; Android)</span><span class="tag">Angular</span><span class="tag">HTML5</span><span class="tag">CSS3</span>
+          </div></div>
+          <div class="skill-row"><h4>Embedded &amp; electronics</h4><div class="tags">
+            <span class="tag hl">ATmega328P</span><span class="tag hl">LoRa</span><span class="tag">C</span><span class="tag">Inductive sensors</span><span class="tag">Timers &amp; interrupts</span><span class="tag">Serial / USB</span><span class="tag">Data acquisition</span><span class="tag">Real-time telemetry</span>
+          </div></div>
+          <div class="skill-row"><h4>Security</h4><div class="tags">
+            <span class="tag">DevSecOps</span><span class="tag">Data privacy</span><span class="tag">Security policies</span><span class="tag">Regulated environments</span>
+          </div></div>
+          <div class="skill-row"><h4>DevOps &amp; methods</h4><div class="tags">
+            <span class="tag">Git / GitHub</span><span class="tag">Docker</span><span class="tag">Jenkins</span><span class="tag">CI/CD</span><span class="tag">Scrum</span><span class="tag">Kanban</span><span class="tag">Empirical SE</span>
+          </div></div>
+        </div>
 
-  </main><!-- End #main -->
+        <div class="langs reveal">
+          <span><b>Portuguese</b>: native</span>
+          <span><b>English</b>: intermediate, professional working use</span>
+          <span><b>Spanish</b>: basic</span>
+        </div>
+      </div>
+    </section>
 
-  <!-- ======= Footer ======= -->
-  <footer id="footer">
-    <div class="container">
-      <div class="copyright">
-        &copy; Copyright <strong><span>iPortfolio</span></strong>
+    <!-- ===================== Certificates ===================== -->
+    <section class="block" id="certificates">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="num">06 · Certificates</span>
+          <h2>Courses &amp; certificates</h2>
+          <p><span id="cert-total">—</span> certificates from DIO, Alura, IEL and extension programs. Select any item to view it.</p>
+        </div>
+        <div id="cert-filters" class="filters" role="toolbar" aria-label="Filter certificates"></div>
+        <div id="cert-root"></div>
       </div>
-      <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you purchased the pro version. -->
-        <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/ -->
-        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+    </section>
+
+    <!-- ===================== Contact ===================== -->
+    <section class="block" id="contact">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="num">07 · Contact</span>
+          <h2>Let’s talk</h2>
+          <p>Open to research collaborations, industry roles, international internships and relocation.</p>
+        </div>
+
+        <div class="contact-grid reveal">
+          <ul class="contact-list">
+            <li><span>Email</span><a href="mailto:eronjr17.ej@gmail.com">eronjr17.ej@gmail.com</a></li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/eronildo-junior-oficial/" target="_blank" rel="noopener noreferrer">in/eronildo-junior-oficial</a></li>
+            <li><span>GitHub</span><a href="https://github.com/ERONILDOJUNIOR" target="_blank" rel="noopener noreferrer">ERONILDOJUNIOR</a></li>
+            <li><span>Instagram</span><a href="https://www.instagram.com/eronildojunioroficial/" target="_blank" rel="noopener noreferrer">@eronildojunioroficial</a></li>
+            <li><span>Based in</span>Salvador, Bahia, Brazil</li>
+          </ul>
+
+          <form class="contact" action="https://formsubmit.co/2d2db6227d425c18e5f272fd4faea03b" method="POST">
+            <!-- FormSubmit settings -->
+            <input type="hidden" name="_subject" value="New message from eronildojunior.github.io">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_next" value="https://eronildojunior.github.io/?sent=1#contact">
+            <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <p class="form-ok" id="form-ok" role="status" hidden>Thanks! Your message was sent. I’ll get back to you soon.</p>
+            <div class="row">
+              <label>Name<input type="text" name="name" required autocomplete="name"></label>
+              <label>Email<input type="email" name="email" required autocomplete="email"></label>
+            </div>
+            <label>Subject<input type="text" name="subject" required></label>
+            <label>Message<textarea name="message" rows="6" required></textarea></label>
+            <button type="submit" class="btn primary">Send message</button>
+          </form>
+        </div>
       </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Eronildo José da Silva Júnior</span>
+      <span>Salvador · Brazil</span>
     </div>
-  </footer><!-- End  Footer -->
+  </footer>
 
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <!-- Certificate viewer -->
+  <dialog id="viewer" class="viewer" aria-label="Certificate">
+    <button class="close" aria-label="Close">×</button>
+    <figure>
+      <img alt="">
+      <figcaption><span class="cap"></span><a target="_blank" rel="noopener">Open original ↗</a></figcaption>
+    </figure>
+  </dialog>
 
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/typed.js/typed.min.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
-
+  <script src="assets/data/certificates.js"></script>
+  <script src="assets/js/site.js"></script>
 </body>
-
 </html>
