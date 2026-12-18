@@ -25,6 +25,35 @@
 
 <body>
 
+  <!-- ===================== Loading screen ===================== -->
+  <div id="loader" class="loader" role="status" aria-live="polite">
+    <div class="loader-card">
+      <div class="loader-mark" aria-hidden="true">
+        <svg class="loader-ring" viewBox="0 0 50 50"><circle cx="25" cy="25" r="21"/></svg>
+        <span>E<i></i></span>
+      </div>
+      <p>Loading<span class="dots"><b>.</b><b>.</b><b>.</b></span></p>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var el = document.getElementById("loader"), t0 = Date.now(), gone = false;
+      document.documentElement.classList.add("is-loading");
+      function hide() {
+        if (gone) return; gone = true;
+        var wait = Math.max(0, 450 - (Date.now() - t0)); // avoid a flash on fast loads
+        setTimeout(function () {
+          el.classList.add("done");
+          document.documentElement.classList.remove("is-loading");
+          setTimeout(function () { el.remove(); }, 600);
+        }, wait);
+      }
+      if (document.readyState === "complete") hide();
+      else window.addEventListener("load", hide);
+      setTimeout(hide, 6000); // never block the page for long
+    })();
+  </script>
+
   <!-- ===================== Nav ===================== -->
   <header class="nav">
     <div class="wrap">
