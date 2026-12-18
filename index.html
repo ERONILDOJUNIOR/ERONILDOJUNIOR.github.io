@@ -32,25 +32,39 @@
         <svg class="loader-ring" viewBox="0 0 50 50"><circle cx="25" cy="25" r="21"/></svg>
         <span>E<i></i></span>
       </div>
-      <p>Loading<span class="dots"><b>.</b><b>.</b><b>.</b></span></p>
+      <p><span class="loader-text">Loading</span><span class="dots"><b>.</b><b>.</b><b>.</b></span></p>
     </div>
   </div>
   <script>
     (function () {
-      var el = document.getElementById("loader"), t0 = Date.now(), gone = false;
-      document.documentElement.classList.add("is-loading");
+      var el = document.getElementById("loader"),
+          label = el.querySelector(".loader-text"),
+          root = document.documentElement,
+          t0 = Date.now(), loaded = false;
+
       function hide() {
-        if (gone) return; gone = true;
-        var wait = Math.max(0, 450 - (Date.now() - t0)); // avoid a flash on fast loads
-        setTimeout(function () {
-          el.classList.add("done");
-          document.documentElement.classList.remove("is-loading");
-          setTimeout(function () { el.remove(); }, 600);
-        }, wait);
+        el.classList.add("done");
+        root.classList.remove("is-loading");
       }
-      if (document.readyState === "complete") hide();
-      else window.addEventListener("load", hide);
-      setTimeout(hide, 6000); // never block the page for long
+      // Show the loader again, e.g. while the contact form is being sent
+      window.showLoader = function (text) {
+        label.textContent = text || "Loading";
+        root.classList.add("is-loading");
+        el.classList.remove("done");
+      };
+      window.hideLoader = hide;
+
+      root.classList.add("is-loading");
+      function initialHide() {
+        if (loaded) return; loaded = true;
+        setTimeout(hide, Math.max(0, 450 - (Date.now() - t0))); // avoid a flash on fast loads
+      }
+      if (document.readyState === "complete") initialHide();
+      else window.addEventListener("load", initialHide);
+      setTimeout(initialHide, 6000); // never block the page for long
+
+      // Coming back with the browser's Back button: don't leave the overlay up
+      window.addEventListener("pageshow", function (e) { if (e.persisted) hide(); });
     })();
   </script>
 

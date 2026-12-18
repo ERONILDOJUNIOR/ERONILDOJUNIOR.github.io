@@ -145,6 +145,23 @@
     start();
   }
 
+  /* ---------- Contact: loading overlay while the message is sent ---------- */
+  const contactForm = document.querySelector("form.contact");
+  if (contactForm) {
+    contactForm.addEventListener("submit", () => {
+      // "submit" only fires after the browser's field validation has passed
+      const btn = contactForm.querySelector('button[type="submit"]');
+      if (btn) { btn.disabled = true; btn.textContent = "Sending…"; }
+      if (window.showLoader) window.showLoader("Sending message");
+    });
+    // Restore the button if the user comes back with the Back button
+    window.addEventListener("pageshow", (e) => {
+      if (!e.persisted) return;
+      const btn = contactForm.querySelector('button[type="submit"]');
+      if (btn) { btn.disabled = false; btn.textContent = "Send message"; }
+    });
+  }
+
   /* ---------- Contact: confirmation after FormSubmit redirect ---------- */
   const params = new URLSearchParams(location.search);
   if (params.get("sent") === "1") {
